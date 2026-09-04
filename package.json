@@ -1,0 +1,16 @@
+{
+  "name": "prospector-empleos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Apunta el motor de prospeccion a empleadores en vez de clientes. Busca, puntua y arma el mensaje.",
+  "scripts": {
+    "buscar": "node --no-warnings src/index.js buscar",
+    "top": "node --no-warnings src/index.js top",
+    "mensaje": "node --no-warnings src/index.js mensaje",
+    "estado": "node --no-warnings src/index.js estado",
+    "marcar": "node --no-warnings src/index.js marcar",
+    "tanda": "node --no-warnings src/index.js tanda",
+    "contactos": "node --no-warnings src/index.js contactos"
+  }
+}
