@@ -1,0 +1,8 @@
+node_modules
+
+# La base tiene contactos de personas reales y las tandas llevan mis datos.
+# Nada de eso se publica: el repo muestra el sistema, no la información.
+data/
+tandas/
+*.db
+*.db-*
