@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Apunta el motor de prospeccion a empleadores en vez de clientes. Busca, puntua y arma el mensaje.",
+  "description": "Busca ofertas de trabajo remoto en seis fuentes publicas, las deduplica y las puntua contra un perfil.",
   "scripts": {
     "buscar": "node --no-warnings src/index.js buscar",
     "top": "node --no-warnings src/index.js top",
